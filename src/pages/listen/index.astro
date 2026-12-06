@@ -30,7 +30,7 @@ const sortedArtists = artists.sort((a, b) => {
   return featuredOrder || a.data.name.localeCompare(b.data.name);
 });
 
-const productionTeam = team
+const teamMembers = team
   .map((member) => {
     const roles = [...new Set(
       releases.flatMap((release) =>
@@ -129,14 +129,14 @@ const productionTeam = team
       )}
     </section>
 
-    <section class="portfolio-row production-team">
+    <section class="portfolio-row team-members">
       <div class="portfolio-row-heading">
         <h2>{copy.teamTitle}</h2>
       </div>
 
-      {productionTeam.length > 0 ? (
-        <div class="portfolio-carousel" aria-label="Production team">
-          {productionTeam.map((member) => (
+      {teamMembers.length > 0 ? (
+        <div class="portfolio-carousel" aria-label="Team">
+          {teamMembers.map((member) => (
             <a class="portfolio-card team-card" href={`/team/${member.id}/`}>
               <div class="portfolio-image">
                 {member.data.image ? (

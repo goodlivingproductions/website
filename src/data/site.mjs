@@ -9,7 +9,7 @@ export const site = {
   },
   navigation: [
     { label: 'Listen', href: '/listen/' },
-    { label: 'Education', href: '/education/' },
+    { label: 'Team', href: '/team/' },
     { label: 'About', href: '/about/' },
     { label: 'Contact', href: '/contact/' },
   ],
